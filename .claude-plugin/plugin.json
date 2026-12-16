@@ -1,0 +1,20 @@
+{
+  "name": "social-channel-kit",
+  "displayName": "Social Channel Kit",
+  "version": "1.0.0",
+  "description": "Đăng video và xây kênh trên YouTube, TikTok, Instagram, Facebook: hẹn giờ, bìa, nhãn AI, đọc số, tìm nguyên nhân 0 view, kiểm tra luật nền tảng vừa đổi.",
+  "author": {
+    "name": "ntphiep",
+    "url": "https://github.com/ntphiep"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "tiktok",
+    "instagram",
+    "facebook",
+    "shorts",
+    "channel-growth"
+  ],
+  "skills": "./skills"
+}

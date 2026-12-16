@@ -1,0 +1,16 @@
+[
+  {"id": "youtube-spam", "url": "https://support.google.com/youtube/answer/2801973", "file": "references/growth.md"},
+  {"id": "youtube-monetization", "url": "https://support.google.com/youtube/answer/1311392", "file": "references/growth.md"},
+  {"id": "youtube-ai-disclosure", "url": "https://support.google.com/youtube/answer/14328491", "file": "references/posting.md"},
+  {"id": "youtube-thumbnail-test", "url": "https://support.google.com/youtube/answer/16391400", "file": "references/cover-brand.md"},
+  {"id": "youtube-banner", "url": "https://support.google.com/youtube/answer/10456525", "file": "references/cover-brand.md"},
+  {"id": "youtube-promote", "url": "https://support.google.com/youtube/answer/16869935", "file": "references/automation.md"},
+  {"id": "youtube-api-quota", "url": "https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits", "file": "references/automation.md"},
+  {"id": "instagram-publishing", "url": "https://developers.facebook.com/docs/instagram-platform/content-publishing", "file": "references/automation.md", "browser": true},
+  {"id": "instagram-private-replies", "url": "https://developers.facebook.com/docs/instagram-platform/private-replies", "file": "references/automation.md", "browser": true},
+  {"id": "facebook-ai-label", "url": "https://creators.facebook.com/blog/evolving-our-approach-to-labeling-ai-generated-content", "file": "references/posting.md", "browser": true},
+  {"id": "tiktok-integrity", "url": "https://www.tiktok.com/community-guidelines/en/integrity-authenticity", "file": "references/automation.md", "browser": true},
+  {"id": "tiktok-fyf", "url": "https://www.tiktok.com/community-guidelines/en/fyf-standards", "file": "references/growth.md", "browser": true},
+  {"id": "tiktok-not-recommended", "url": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/why-is-my-account-not-being-recommended", "file": "references/growth.md", "browser": true},
+  {"id": "tiktok-posting-api", "url": "https://developers.tiktok.com/doc/content-posting-api-get-started", "file": "references/automation.md", "browser": true}
+]

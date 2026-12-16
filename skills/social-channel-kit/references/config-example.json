@@ -1,0 +1,11 @@
+{
+  "channel": "My Channel",
+  "edge_profile": "Profile 5",
+  "youtube": {"channel_id": "UC...", "handle": "@...", "authuser": 1},
+  "facebook": {"page_id": "...", "profile_id": "..."},
+  "instagram": {"handle": "@..."},
+  "tiktok": {"handle": "@..."},
+  "composio": {"youtube": "...", "facebook": "...", "instagram": "..."},
+  "timezone": "Asia/Ho_Chi_Minh",
+  "metrics_file": "path to the tracking table"
+}

@@ -1,0 +1,29 @@
+# Tăng view và follow
+
+## Luật đang dùng
+
+| Luật | Nguồn |
+|---|---|
+| Nhắm Stayed to watch từ 70%; thấp hơn thì sửa giây đầu trước khi sửa độ dài | TC, youtu.be/xDXavbjbSTI |
+| Ý tưởng và giây đầu quan trọng hơn giờ đăng: 3.098 Short, giờ và ngày gần như không khác | TC, youtu.be/mq-lTGn-ykM |
+| Video trội thì làm 5 video tiếp cùng khuôn, đổi chủ đề | TC, cùng video |
+| Trong cùng khuôn vẫn đổi nhạc, hình, câu mở; YouTube nêu nhạc giống hệt và hình AI lặp lại làm ví dụ spam | CT, support.google.com/youtube/answer/2801973 |
+| Gắn Related video từ mọi Short sang video dài; 5 giây cuối nói và chỉ vào link | CT, blog.youtube, 14/07/2026 |
+| 5 tới 10 giây đầu của video dài trả lời đúng điều Short đã hứa, không intro | CT, cùng trang |
+| Tiêu đề YouTube: ý chính trong 40 ký tự đầu, tổng dưới 80 | TC, youtu.be/dLfJT7Udrkk |
+| Nói cụm tìm kiếm ở câu đầu video | TC, youtu.be/Z7eUUns2v9k |
+| Đăng quiz ở tab Posts giữa 2 video | TC, youtu.be/B617i78KlDk |
+
+## Thử nghiệm
+
+- Mỗi lần thử 1 yếu tố, so trung vị, cùng tuổi video. Không kết luận từ 1 video.
+- 10 video đầu thường dưới mức của chính kênh sau này; đổi hướng khi 20 tới 30 video không có video nào gấp 3 trung vị `[TC, youtu.be/mq-lTGn-ykM]`.
+
+## TikTok 0 view
+
+1. Trong app: Profile, menu, TikTok Studio, More tools, Account check; và xem dòng "Ineligible for recommendation" dưới username. Có thì bấm Appeal `[CT, support.tiktok.com]`.
+2. Trên web: inbox, trang công khai khi không đăng nhập, nguồn traffic 7 ngày trong TikTok Studio.
+3. Bài công khai, không cảnh báo mà For You 0%: nghi tài khoản mới hoặc cách đăng. Phép thử là đăng tay 1 video bằng app, so sau 48 giờ `[nhân quả chưa xác minh]`.
+4. Không xoá rồi đăng lại liên tục, không VPN, không mua view.
+
+Các field JSON `penaltyContext.reviewed` "0", `originalItem` false và bản phát 540p có ở cả video 28.100 view, nên không phải dấu hiệu bị phạt `[live 16/12/2026]`.
