@@ -12,6 +12,7 @@
 - `edgectl start <tên> --profile "<edge_profile>"`, dùng đường dẫn tuyệt đối cho mọi file; đường dẫn tương đối làm TikTok nhận file 0 byte `[live 15/12/2026]`.
 - YouTube: mở `https://www.youtube.com/channel_switcher?authuser=<n>`, bấm đúng kênh, rồi mới vào Studio `[live 16/12/2026]`.
 - Facebook: mở page, bấm "Switch to <page>". Thiếu bước này thì menu reel không có Edit reel và Insights `[live 16/12/2026]`.
+- Facebook, trước khi đọc tiêu chí kiếm tiền hay bấm nút: cookie `i_user` phải bằng ID của page. Không có `i_user` là đang ở profile cá nhân, và cùng một URL hiện tiêu chí của profile `[live 17/12/2026]`.
 
 ## Từng nền tảng
 
@@ -26,6 +27,16 @@
 | Facebook | Đổi avatar hay cover | Facebook tự đăng 1 bài lên page, không tắt được |
 
 Meta ghi reel có giọng AI nghe như thật mà thiếu nhãn thì mất đề xuất, lặp lại thì cả page bị `[CT, creators.facebook.com, 02/12/2026]`.
+
+## Video dài YouTube
+
+1. Dùng script Playwright nối vào `edgectl cdp`, cửa sổ 1400 x 1000. Nút trong hộp upload nhận click của locator `[live 17/12/2026]`.
+2. Tải file, điền tiêu đề, mô tả, audience, AI use, tag. Giọng đọc AI nghe như thật thì chọn Yes.
+3. Thumbnail: A/B Testing, tối đa 3 hình. Video còn riêng tư hay đang hẹn giờ thì Studio ghi "Not eligible"; đọc lại sau khi công khai `[CT, support.google.com/youtube/answer/16391400]`.
+4. Phụ đề: tải file `.srt` có mốc giờ.
+5. Màn hình kết thúc: chọn mẫu 1 video và 1 nút đăng ký, gõ giờ bắt đầu của từng thành phần, kéo tới ô trống đã chừa, tua tới cảnh cuối để xem có che chữ không. Ô giờ ghi phút:giây:khung hình.
+6. Chờ kiểm tra bản quyền xong, chọn Schedule, gõ ngày và giờ, đọc lại câu xác nhận.
+7. Sau khi công khai: ghim comment, gắn Related video từ các Short; link công khai trả 200 thì mới gắn được.
 
 ## Hậu kỳ mỗi video
 

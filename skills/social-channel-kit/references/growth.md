@@ -10,7 +10,9 @@
 | Trong cùng khuôn vẫn đổi nhạc, hình, câu mở; YouTube nêu nhạc giống hệt và hình AI lặp lại làm ví dụ spam | CT, support.google.com/youtube/answer/2801973 |
 | Gắn Related video trước giờ Short lên, đích đúng điều Short vừa kể; 5 giây cuối nói và chỉ vào link | CT, blog.youtube, 14/07/2026 |
 | Đọc Short ở giờ thứ 6, không đọc tổng view: dưới 300 thì không Short nào trong 111 Short qua 10.000; 1.000 tới 3.000 thì 3 trên 36 | TC, youtu.be/KNHzlTAAAHA |
-| Không trả lời câu hỏi chính trước giây 15; giây 5 tới 15 là hậu quả hay ví dụ tự thử, lịch sử để sau | Số đo 3 Short của kênh, 17/12/2026, nhân quả chưa xác minh |
+| Đáp án để tới 10 giây cuối; giây 5 tới 15 là hậu quả hay ví dụ tự thử, lịch sử để sau | TC, youtu.be/f1Rrulza3vA t=170, youtu.be/XcTzxw9JAnM t=308; số đo 3 Short của kênh, nhân quả chưa xác minh |
+| Không gắn card giữa video dài; chỉ dùng màn hình kết thúc | TC, youtu.be/A0ODlR67978 t=661 |
+| Đọc A/B thumbnail sau tối đa 2 tuần, không đổi sau vài giờ | CT, support.google.com/youtube/answer/16391400 |
 | 5 tới 10 giây đầu của video dài trả lời đúng điều Short đã hứa, không intro | CT, cùng trang |
 | Tiêu đề YouTube: ý chính trong 40 ký tự đầu, tổng dưới 80 | TC, youtu.be/dLfJT7Udrkk |
 | Nói cụm tìm kiếm ở câu đầu video | TC, youtu.be/Z7eUUns2v9k |
