@@ -10,9 +10,9 @@ t open "https://www.tiktok.com/tiktokstudio/upload/post/$id?from=creator_center"
 t wait '!!document.querySelector(".cover-container .edit-container")' --stable 4 --timeout 40 >/dev/null
 t eval '(()=>{document.querySelector(".cover-container .edit-container").click();return 1})()' >/dev/null
 t wait '!!document.querySelector(".cover-editor-header button")' --stable 3 --timeout 30 >/dev/null
-# A post that already has an uploaded cover shows a delete button; otherwise open the Upload cover tab.
-t eval '(()=>{const d=document.querySelector(".ImageUpload__deleteButton");if(d){d.click();return "delete"}const u=[...document.querySelectorAll("button,[role=tab],div,span")].filter(x=>x.innerText&&x.innerText.trim()=="Upload cover").pop();if(u)u.click();return "tab"})()' >/dev/null
-t wait '!!document.querySelector("input[type=file][accept*=\"image/jpeg\"]")' --timeout 20 >/dev/null
+# A post with an uploaded cover shows a delete button, which ignores clicks until the editor has settled, so click again on
+# every poll until the file input appears; a post without one needs the Upload cover tab.
+t wait '(()=>{if(document.querySelector("input[type=file][accept*=\"image/jpeg\"]"))return true;const d=document.querySelector(".ImageUpload__deleteButton")||[...document.querySelectorAll("button,[role=tab],div,span")].filter(x=>x.innerText&&x.innerText.trim()=="Upload cover").pop();if(d)d.click();return false})()' --timeout 30 >/dev/null
 t ab upload "input[accept*='image/jpeg']" "$img" >/dev/null
 t wait 'document.querySelector("img.ImageUpload__preview")?.naturalWidth==1080' --stable 2 --timeout 30 >/dev/null
 t eval '(()=>{[...document.querySelectorAll(".cover-editor-header button")].find(b=>b.innerText.trim()=="Save").click();return 1})()' >/dev/null

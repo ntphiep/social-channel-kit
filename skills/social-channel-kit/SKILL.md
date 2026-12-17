@@ -40,9 +40,10 @@ Mục đích của mọi lựa chọn: view, follow, thương hiệu, rồi ti�
 | Lệnh | Việc |
 |---|---|
 | `scripts/yt-thumbnail.sh <session> <video_id> <ảnh>` | Đổi bìa YouTube, chờ lưu xong `[live 16/12/2026]` |
+| `scripts/yt-related-video.sh <session> <short_id> <id đích>` | Gắn Related video cho Short, đọc lại ô đã lưu `[live 17/12/2026]` |
 | `scripts/fb-thumbnail.sh <session> <reel_id> <ảnh>` | Đổi bìa reel Facebook đã đăng `[live 16/12/2026]` |
 | `scripts/fb-ai-label.sh <session> <reel_id>` | Bật nhãn AI reel Facebook, đọc lại trên trang |
-| `scripts/tiktok-thumbnail.sh <session> <post_id> <ảnh>` | Đổi bìa TikTok đã đăng, 1 lần mỗi ngày `[live 16/12/2026]` |
+| `scripts/tiktok-thumbnail.sh <session> <post_id> <ảnh>` | Đổi bìa TikTok đã đăng, 1 lần mỗi ngày `[live 17/12/2026]` |
 | `scripts/tiktok-hashtags.sh <session> tag...` | Gõ hashtag thành link, so chữ từng tag |
 | `scripts/choose_file.py`, `scripts/real_click.py` | Chọn file qua nút, bấm chuột thật trong YouTube Studio |
 | `scripts/check_updates.py` | So 14 trang chính thức với lần đọc trước |
