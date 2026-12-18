@@ -32,9 +32,9 @@ Meta ghi reel có giọng AI nghe như thật mà thiếu nhãn thì mất đề
 
 1. Dùng script Playwright nối vào `edgectl cdp`, cửa sổ 1400 x 1000. Nút trong hộp upload nhận click của locator `[live 17/12/2026]`.
 2. Tải file, điền tiêu đề, mô tả, audience, AI use, tag. Giọng đọc AI nghe như thật thì chọn Yes.
-3. Thumbnail: A/B Testing, tối đa 3 hình. Video còn riêng tư hay đang hẹn giờ thì Studio ghi "Not eligible"; đọc lại sau khi công khai `[CT, support.google.com/youtube/answer/16391400]`.
+3. Thumbnail: dừng thử nghiệm giữa chừng thì mở menu của hình, Xem báo cáo thử nghiệm, Chọn hình này, Dừng `[live 18/12/2026]`. A/B Testing, tối đa 3 hình. Video còn riêng tư hay đang hẹn giờ thì Studio ghi "Not eligible"; đọc lại sau khi công khai `[CT, support.google.com/youtube/answer/16391400]`.
 4. Phụ đề: tải file `.srt` có mốc giờ.
-5. Màn hình kết thúc: chọn mẫu 1 video và 1 nút đăng ký, gõ giờ bắt đầu của từng thành phần, kéo tới ô trống đã chừa, tua tới cảnh cuối để xem có che chữ không. Ô giờ ghi phút:giây:khung hình.
+5. Màn hình kết thúc: Studio chỉ cho đặt thành phần trong khung từ 2% tới 97,5% chiều ngang và từ 12,9% tới 84,5% chiều dọc; trên khung 1920 x 1080, nút đăng ký không lên cao hơn y 139 `[live 18/12/2026]`. Ô trống chừa trong video phải nằm trong khung đó. Chọn mẫu 1 video và 1 nút đăng ký, gõ giờ bắt đầu của từng thành phần, kéo tới ô trống đã chừa, tua tới cảnh cuối để xem có che chữ không. Ô giờ ghi phút:giây:khung hình.
 6. Chờ kiểm tra bản quyền xong, chọn Schedule, gõ ngày và giờ, đọc lại câu xác nhận.
 7. Sau khi công khai: ghim comment, gắn Related video từ các Short; link công khai trả 200 thì mới gắn được.
 
