@@ -25,6 +25,8 @@
 | Instagram | Meta Business Suite, `reels_composer/?asset_id=<page_id>`; nhãn AI bật sau khi bài lên, ở Edit | Reel đã đăng không đổi bìa trên web; caption gõ tay trong hộp Edit không lưu |
 | Facebook | Cùng composer; nhãn AI bật ngay sau khi reel lên bằng `fb-ai-label.sh` | Lưu mất khoảng 10 giây, rời trang sớm thì mất thay đổi |
 | Facebook | Đổi avatar hay cover | Facebook tự đăng 1 bài lên page, không tắt được |
+| Mọi nền tảng | File trên 50 MB: `edgectl ab upload` vào `input[type=file]`; ab đi theo tab hiện tại, chọn tab bằng `ab tab t<n>`. Input chỉ hiện khi bấm (Meta): bật `Page.setInterceptFileChooserDialog` rồi gửi `DOM.setFileInputFiles` với `backendNodeId` của sự kiện `Page.fileChooserOpened` | Playwright `set_input_files` với file 44 MB treo rồi làm clone chết `[live 27/12/2026]` |
+| Meta Business Suite | Composer mở theo `asset_id` trong URL; sai id thì ô Post to hiện page khác. Bước Share bật sẵn Auto-generated captions: phim có chữ in thì bỏ tick | Trang `facebook.com` không có `[role=main]` chứa caption reel: đọc lại caption và nhãn AI bằng cách mở lại Edit reel `[live 27/12/2026]` |
 
 Meta ghi reel có giọng AI nghe như thật mà thiếu nhãn thì mất đề xuất, lặp lại thì cả page bị `[CT, creators.facebook.com, 02/12/2026]`.
 
@@ -32,9 +34,9 @@ Meta ghi reel có giọng AI nghe như thật mà thiếu nhãn thì mất đề
 
 1. Dùng script Playwright nối vào `edgectl cdp`, cửa sổ 1400 x 1000. Nút trong hộp upload nhận click của locator `[live 17/12/2026]`.
 2. Tải file, điền tiêu đề, mô tả, audience, AI use, tag. Giọng đọc AI nghe như thật thì chọn Yes.
-3. Thumbnail: dừng thử nghiệm giữa chừng thì mở menu của hình, Xem báo cáo thử nghiệm, Chọn hình này, Dừng `[live 18/12/2026]`. A/B Testing, tối đa 3 hình. Video còn riêng tư hay đang hẹn giờ thì Studio ghi "Not eligible"; đọc lại sau khi công khai `[CT, support.google.com/youtube/answer/16391400]`.
-4. Phụ đề: tải file `.srt` có mốc giờ.
-5. Màn hình kết thúc: Studio chỉ cho đặt thành phần trong khung từ 2% tới 97,5% chiều ngang và từ 12,9% tới 84,5% chiều dọc; trên khung 1920 x 1080, nút đăng ký không lên cao hơn y 139 `[live 18/12/2026]`. Ô trống chừa trong video phải nằm trong khung đó. Chọn mẫu 1 video và 1 nút đăng ký, gõ giờ bắt đầu của từng thành phần, kéo tới ô trống đã chừa, tua tới cảnh cuối để xem có che chữ không. Ô giờ ghi phút:giây:khung hình.
+3. Thumbnail: nút Thử nghiệm mở hộp chọn giữa "Hình thu nhỏ thích ứng" và "Thử nghiệm A/B"; Thử nghiệm A/B có 3 chế độ, "Tiêu đề và hình thu nhỏ" ghép cặp tiêu đề với hình, ảnh nạp thẳng vào 3 `input[type=file][accept*=image]` cuối của hộp `[live 27/12/2026]`. Dừng thử nghiệm giữa chừng thì mở menu của hình, Xem báo cáo thử nghiệm, Chọn hình này, Dừng `[live 18/12/2026]`. A/B Testing, tối đa 3 hình. Video còn riêng tư hay đang hẹn giờ thì Studio ghi "Not eligible"; đọc lại sau khi công khai `[CT, support.google.com/youtube/answer/16391400]`.
+4. Phụ đề: tải file `.srt` có mốc giờ chỉ khi phim không có chữ in sẵn; có chữ in mà thêm track CC thì người xem bật CC thấy 2 dòng chữ đè nhau `[live 20/12/2026]`.
+5. Màn hình kết thúc: Studio chỉ cho đặt thành phần trong khung từ 2% tới 97,5% chiều ngang và từ 12,9% tới 84,5% chiều dọc; trên khung 1920 x 1080, nút đăng ký không lên cao hơn y 139 `[live 18/12/2026]`. Ô trống chừa trong video phải nằm trong khung đó. Chọn mẫu 1 video và 1 nút đăng ký hoặc "Lấy màn hình kết thúc của video gần đây nhất" (lấy vị trí nhưng ô video về cỡ mặc định 155 x 87 trên preview 480 x 270, phải kéo tay nắm góc để đổi cỡ; nút đăng ký bị hút về y 141 hoặc 157 trên khung 1080) `[live 27/12/2026]`, gõ giờ bắt đầu của từng thành phần, kéo tới ô trống đã chừa, tua tới cảnh cuối để xem có che chữ không. Ô giờ ghi phút:giây:khung hình.
 6. Chờ kiểm tra bản quyền xong, chọn Schedule, gõ ngày và giờ, đọc lại câu xác nhận.
 7. Sau khi công khai: ghim comment, gắn Related video từ các Short; link công khai trả 200 thì mới gắn được.
 
