@@ -27,7 +27,7 @@
 
 1. Trong app: Profile, menu, TikTok Studio, More tools, Account check; và xem dòng "Ineligible for recommendation" dưới username. Có thì bấm Appeal `[CT, support.tiktok.com]`.
 2. Trên web: inbox, trang công khai khi không đăng nhập, nguồn traffic 7 ngày trong TikTok Studio.
-3. Bài công khai, không cảnh báo mà For You 0%: nghi tài khoản mới hoặc cách đăng. Phép thử là đăng tay 1 video bằng app, so sau 48 giờ `[nhân quả chưa xác minh]`.
+3. Bài công khai, không cảnh báo mà For You 0%: nghi nhất là đăng bằng trình duyệt tự động trên máy tính. Tài khoản mới thì đăng tay bằng app điện thoại ngay từ bài đầu; đã dính thì đăng tay 1 video bằng app, đọc sau 48 giờ: từ 100 view là lỗi ở cách đăng, dưới 20 view thì gửi hỗ trợ trong app `[diễn đàn BlackHatWorld, mmo4me, Reddit; TikTok không xác nhận]`.
 4. Không xoá rồi đăng lại liên tục, không VPN, không mua view.
 
 Các field JSON `penaltyContext.reviewed` "0", `originalItem` false và bản phát 540p có ở cả video 28.100 view, nên không phải dấu hiệu bị phạt `[live 16/12/2026]`.
