@@ -25,6 +25,7 @@
 | Instagram | Meta Business Suite, `reels_composer/?asset_id=<page_id>`; nhãn AI bật sau khi bài lên, ở Edit | Reel đã đăng không đổi bìa trên web; caption gõ tay trong hộp Edit không lưu |
 | Facebook | Cùng composer; nhãn AI bật ngay sau khi reel lên bằng `fb-ai-label.sh` | Lưu mất khoảng 10 giây, rời trang sớm thì mất thay đổi |
 | Facebook | Đổi avatar hay cover | Facebook tự đăng 1 bài lên page, không tắt được |
+| Hẹn giờ | Studio: mở Lên lịch, `fill` ô giờ rồi Enter, đọc lại giá trị trước khi bấm; Meta: bước Share, Schedule, gõ ngày `dd/mm/yyyy`, giờ, phút cho từng nền tảng | Bấm chuột rồi gõ vào ô giờ của Studio không ăn, giờ vẫn 00:00; Meta ghi múi giờ Asia/Jakarta, cùng UTC+7 `[live 29/12/2026]` |
 | Mọi nền tảng | File trên 50 MB: `edgectl ab upload` vào `input[type=file]`; ab đi theo tab hiện tại, chọn tab bằng `ab tab t<n>`. Input chỉ hiện khi bấm (Meta): bật `Page.setInterceptFileChooserDialog` rồi gửi `DOM.setFileInputFiles` với `backendNodeId` của sự kiện `Page.fileChooserOpened` | Playwright `set_input_files` với file 44 MB treo rồi làm clone chết `[live 27/12/2026]` |
 | Meta Business Suite | Composer mở theo `asset_id` trong URL; sai id thì ô Post to hiện page khác. Bước Share bật sẵn Auto-generated captions: phim có chữ in thì bỏ tick | Trang `facebook.com` không có `[role=main]` chứa caption reel: đọc lại caption và nhãn AI bằng cách mở lại Edit reel `[live 27/12/2026]` |
 
